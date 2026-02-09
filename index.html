@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>For Shanzay ❤️</title>
+
+<style>
+body {
+    margin: 0;
+    padding: 0;
+    font-family: 'Poppins', sans-serif;
+    background: linear-gradient(135deg, #ff4e8b, #6a5cff);
+    overflow-x: hidden;
+    text-align: center;
+    color: white;
+}
+
+/* Background music hidden player */
+audio {
+    display: none;
+}
+
+/* Floating hearts */
+.heart {
+    position: fixed;
+    bottom: -10px;
+    font-size: 24px;
+    animation: floatUp 8s linear infinite;
+}
+
+@keyframes floatUp {
+    0% { transform: translateY(0); opacity: 1; }
+    100% { transform: translateY(-120vh); opacity: 0; }
+}
+
+/* Confetti */
+.confetti {
+    position: fixed;
+    top: -10px;
+    font-size: 18px;
+    animation: fall 6s linear infinite;
+}
+
+@keyframes fall {
+    0% { transform: translateY(0); }
+    100% { transform: translateY(120vh); }
+}
+
+/* Gifts */
+.gift {
+    background: rgba(255,255,255,0.1);
+    margin: 20px auto;
+    padding: 25px;
+    border-radius: 20px;
+    width: 90%;
+    max-width: 500px;
+    backdrop-filter: blur(10px);
+}
+
+/* Gift 2 paragraph font */
+.gift2 p {
+    font-family: 'Brush Script MT', cursive;
+    font-size: 1.6rem;
+    line-height: 1.6;
+}
+
+/* Gift 3 responsive love letter */
+.gift3 p {
+    font-size: clamp(14px, 4vw, 20px);
+    line-height: 1.8;
+}
+
+/* Teddy gif */
+.teddy {
+    width: 120px;
+    margin-top: 10px;
+}
+
+h1 {
+    font-size: 2.5rem;
+    margin-top: 20px;
+}
+</style>
+</head>
+
+<body>
+
+<!-- Background Music -->
+<audio autoplay loop>
+    <source src="perfect.mp3" type="audio/mpeg">
+</audio>
+
+<h1>For You Shanzay ❤️</h1>
+
+<div class="gift gift1">
+    <h2>Gift 1 🎁</h2>
+    <p>You mean everything to me.</p>
+    <img src="https://media.giphy.com/media/3oriO0OEd9QIDdllqo/giphy.gif" class="teddy">
+</div>
+
+<div class="gift gift2">
+    <h2>Gift 2 🎁</h2>
+    <p>
+        Every heartbeat whispers your name… and every moment without you feels incomplete.
+    </p>
+</div>
+
+<div class="gift gift3">
+    <h2>Gift 3 🎁</h2>
+    <p>
+i know i have said this before; but i ahmad khan, promise u to never let go of ur hand no matter how hard things get. i wanted to show u i'll stick by ur side no matter what and i think i did an almost decent job. dearest shanzu u have no idea how sweet my mouth is whenever i say that name.. ahhhhh shanzu... i just wanted to say please wait for me to get my act togather so i can come and take u away to our special place. i know we'll get there inshallah. the thought of that NOT happening doesn't even enter my mind anymore. And Godforbid if anything happens then remember; i'll search for you in a thousand worlds and ten thouasnd life times, every corner of the of the universe. our little universe. you are so pretty that it makes me question how lucky did i have to be to stumble upon u. like u have the kind of beauty that make u care about beauty. hope that makes sense. write this all down so u wont forget, u found u person for life, for forever. this man doesn't falter, doesn't abandon and most certainly doesn't cower in the face of dissuade. i love you 3000. 1 million kisses for my baby. A.
+    </p>
+</div>
+
+<!-- Floating Hearts Script -->
+<script>
+function createHeart() {
+    const heart = document.createElement("div");
+    heart.classList.add("heart");
+    heart.innerHTML = "❤️";
+    heart.style.left = Math.random() * 100 + "vw";
+    heart.style.fontSize = Math.random() * 20 + 15 + "px";
+    document.body.appendChild(heart);
+    setTimeout(() => heart.remove(), 8000);
+}
+setInterval(createHeart, 400);
+</script>
+
+<!-- Confetti Script -->
+<script>
+function createConfetti() {
+    const confetti = document.createElement("div");
+    confetti.classList.add("confetti");
+    confetti.innerHTML = "✨";
+    confetti.style.left = Math.random() * 100 + "vw";
+    document.body.appendChild(confetti);
+    setTimeout(() => confetti.remove(), 6000);
+}
+setInterval(createConfetti, 300);
+</script>
+
+</body>
+</html>
